@@ -41,6 +41,11 @@ https://github.com/0xFireball/root_avd
 ### Meter certificado Burp
 
 
+### Configuracion para interceptar trafico
+
+
+
+
 TODO
 
 ### Herramientas
